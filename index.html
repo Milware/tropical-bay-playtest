@@ -6,14 +6,14 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-CsU9LjkV.js"></script>
+    <script type="module" crossorigin src="./assets/index-Cvb4Z9Z_.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three-core-DFpl-jYX.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-DyOXHlrJ.js">
     <link rel="modulepreload" crossorigin href="./assets/catalog-DTfxEwxo.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-CHk-2DmD.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-DbEy_kiP.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-DkHgNLnd.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-cwh2U8RA.js">
     <link rel="modulepreload" crossorigin href="./assets/overlays-DOnPaAFA.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C0jPvbYj.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-B2ODEqa3.css">
   </head>
   <body>
     <main>
@@ -29,7 +29,6 @@
           <button type="button" class="arcade-secondary arcade-plate" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><i class="pause-icon" aria-hidden="true"></i></button>
         </div>
       </header>
-      <button id="bite-vibration" class="arcade-secondary arcade-plate" type="button" aria-label="Vibration ON" aria-pressed="true" hidden><svg class="vib-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M3 8v8M21 8v8"/></svg><span class="vib-label">Vibration </span><strong id="vibration-state">On</strong></button>
       <div id="camera-zoom-controls" role="group" aria-label="Camera zoom" hidden>
         <button type="button" id="zoom-in-btn" aria-label="Zoom in">+</button>
         <button type="button" id="zoom-out-btn" aria-label="Zoom out">−</button>
@@ -71,7 +70,7 @@
           <strong id="equipment" class="arcade-tag"></strong>
           <div class="panel-links">
             <button type="button" id="world-interaction" class="arcade-secondary" hidden></button>
-            <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Raise Anchor</button>
+            <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Sail</button>
           </div>
         </div>
         <div id="cast-timing" hidden aria-label="Cast timing"><div id="cast-zone"></div><i id="cast-needle"></i></div>
@@ -109,9 +108,14 @@
           <div class="pause-choices">
             <button type="button" id="menu-gear" class="arcade-secondary">Bag &amp; Gear</button>
             <button type="button" id="menu-map" class="arcade-secondary">World Map</button>
-            <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">Replay Tutorial</button>
             <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>Vibration: On</button>
           </div>
+          <details id="pause-more-drawer" class="later-unlocks-drawer pause-more-drawer">
+            <summary>Save &amp; Options</summary>
+            <div id="pause-more-body" class="later-unlocks-body">
+              <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">Replay Tutorial</button>
+            </div>
+          </details>
         </div>
       </dialog>
       <p id="load-status" role="status">Loading Tropical Bay …</p>
