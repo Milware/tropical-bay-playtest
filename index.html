@@ -6,14 +6,14 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-CZ97XH6Z.js"></script>
+    <script type="module" crossorigin src="./assets/index-BGMu6yUH.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three-core-DFpl-jYX.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-DyOXHlrJ.js">
     <link rel="modulepreload" crossorigin href="./assets/catalog-DTfxEwxo.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-CcaEDGzs.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-BvdGJt3G.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-D0x06w0M.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-0dmFJrqR.js">
     <link rel="modulepreload" crossorigin href="./assets/overlays-DOnPaAFA.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DDtruXUb.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BrguMYMS.css">
   </head>
   <body>
     <main>
@@ -105,6 +105,28 @@
             <button type="button" id="menu-close" class="arcade-secondary" aria-label="Close menu">×</button>
           </div>
           <button type="button" id="menu-action" class="arcade-primary">Resume</button>
+          <section class="pause-audio-mixer" aria-label="Audio Volume">
+            <div class="pause-audio-row">
+              <label for="audio-slider-music" class="pause-audio-label">Music</label>
+              <input id="audio-slider-music" class="pause-audio-slider" data-audio-bus="music" type="range" min="0" max="100" step="1" value="75" aria-label="Music volume">
+              <output id="audio-value-music" class="pause-audio-value" for="audio-slider-music">75%</output>
+            </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-sfx" class="pause-audio-label">Sound Effects</label>
+              <input id="audio-slider-sfx" class="pause-audio-slider" data-audio-bus="sfx" type="range" min="0" max="100" step="1" value="85" aria-label="Sound Effects volume">
+              <output id="audio-value-sfx" class="pause-audio-value" for="audio-slider-sfx">85%</output>
+            </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-ambience" class="pause-audio-label">Ambience</label>
+              <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" aria-label="Ambience volume">
+              <output id="audio-value-ambience" class="pause-audio-value" for="audio-slider-ambience">75%</output>
+            </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-dialogue" class="pause-audio-label">Dialogue</label>
+              <input id="audio-slider-dialogue" class="pause-audio-slider" data-audio-bus="dialogue" type="range" min="0" max="100" step="1" value="85" aria-label="Dialogue volume">
+              <output id="audio-value-dialogue" class="pause-audio-value" for="audio-slider-dialogue">85%</output>
+            </div>
+          </section>
           <div class="pause-choices">
             <button type="button" id="menu-gear" class="arcade-secondary">Bag &amp; Gear</button>
             <button type="button" id="menu-map" class="arcade-secondary">World Map</button>
