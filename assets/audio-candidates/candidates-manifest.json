@@ -1,46 +1,231 @@
 {
-  "generatedAt": "2026-12-08 (Runde 5 · Allerletzter Feinschliff: C13 Perfect & Poor — 223/225 bereits freigegeben!)",
+  "generatedAt": "2026-12-09 (Runde 11 · 6 Regionswechsel-Sounds + 7 Call-and-Response Biss/Perfect-Paare!)",
   "approvedRound1": [
-    "15/15 Prio-1",
-    "J06",
-    "J09",
-    "J11",
-    "A12",
-    "A13",
-    "C03",
-    "C18 (#2)",
-    "D03",
-    "D16",
-    "E07",
-    "E08"
+    "R10_J11_R5 (Strange Waters Geister-Horn)"
   ],
   "groups": [
     {
-      "id": "R5_C13",
-      "title": "Runde 5 (Letzte Gruppe!) · C13 Anhieb (Perfect / Good [OK] / Poor)",
+      "id": "R11_J11_REGIONS",
+      "title": "Runde 11 · J11 Die 6 Regionswechsel-Sounds (Harfen → Kreuzfahrtschiff → Nebel → Geisterhorn → Tiefsee-Abgrund)",
       "mode": "oneshot",
-      "currentPath": "assets/audio/sfx/c13_strike_02.mp3",
+      "currentPath": "assets/audio/jingles/j11_region_unlock.mp3",
       "candidates": [
         {
-          "id": "r5_c13_perfect",
-          "label": "Take 1 · Perfect (Strahlendes C-Dur Kristall-Arpeggio C6→E6→G6→C7)",
-          "path": "assets/audio/sfx/c13_strike_01.mp3",
-          "source": "Präzisions-Musik-DSP (-13 LUFS Stereo)",
-          "notes": "Knackiger Anhieb-Zug + mathematisch gestimmtes, unverkennbar positives C-Dur-Kristall-Arpeggio."
+          "id": "j11_r11_r1_amber",
+          "label": "Region 1 · Amber Shoals (Super-fröhliche Harfen-Harmonie, 1,0 s)",
+          "path": "assets/audio-candidates/j11_r11_r1_amber.mp3",
+          "source": "ElevenLabs v2 (Runde 11, 1.0 s, -13 LUFS Stereo)",
+          "notes": "Sonnige, helle Solo-Harfen-Harmonie als fröhlicher Start in die Bucht."
         },
         {
-          "id": "r5_c13_good",
-          "label": "Take 2 · Good (Bereits freigegeben — unverändert)",
-          "path": "assets/audio/sfx/c13_strike_02.mp3",
-          "source": "Freigegeben (Runde 4)",
-          "notes": "Zum direkten Vergleich zwischen Perfect und Poor."
+          "id": "j11_r11_r2_reef",
+          "label": "Region 2 · Coral Reef (Fröhliche Harfen-Harmonie, etwas tiefer, 1,0 s)",
+          "path": "assets/audio-candidates/j11_r11_r2_reef.mp3",
+          "source": "ElevenLabs v2 (Runde 11, 1.0 s, -13 LUFS Stereo)",
+          "notes": "Warme, etwas tiefere & vollere Solo-Harfen-Harmonie für das Korallenriff."
         },
         {
-          "id": "r5_c13_poor",
-          "label": "Take 3 · Poor (Tiefes absteigendes Marimba Da-Dumm / Womp-Womp)",
-          "path": "assets/audio/sfx/c13_strike_03.mp3",
-          "source": "Präzisions-Musik-DSP (LPF 1,8 kHz, -13 LUFS Mono)",
-          "notes": "Zwei klar absteigende tiefe Moll-/Tritonus-Töne (Eb4 → A3-Bend auf G3), charmant-negativ."
+          "id": "j11_r11_r3_ocean",
+          "label": "Region 3 · Open Ocean (Fröhlich-abenteuerliches Kreuzfahrtschiff-Horn, 1,15 s)",
+          "path": "assets/audio-candidates/j11_r11_r3_ocean.mp3",
+          "source": "ElevenLabs v2 (Runde 11, 1.15 s, -13 LUFS Stereo)",
+          "notes": "Freundliches, abenteuerliches Kreuzfahrtschiff-Horn für den Aufbruch aufs offene Meer."
+        },
+        {
+          "id": "j11_r11_r4_fog",
+          "label": "Region 4 · Phantom Fog (Bedrohlicher Nebel-Sound — KEIN Schiffshorn!, 1,25 s)",
+          "path": "assets/audio-candidates/j11_r11_r4_fog.mp3",
+          "source": "ElevenLabs v2 (Runde 11, 1.25 s, -13 LUFS Stereo)",
+          "notes": "Kalter Geisterwind, ferner metallischer Glocken-Schimmer & tiefer dunkler Spannungston (kein Schiffshorn)."
+        },
+        {
+          "id": "j11_r11_r5_strange",
+          "label": "Region 5 · Strange Waters (BEREITS ABGENOMMEN · Gruseliges Geister-Horn)",
+          "path": "assets/audio-candidates/j11_r11_r5_strange.mp3",
+          "source": "100 % unverändert (Milans abgenommener Favorit aus Runde 10)",
+          "notes": "Das abfallende, unheimliche Geisterschiff-Horn mit gläserner Unterwasser-Resonanz."
+        },
+        {
+          "id": "j11_r11_r6_rift",
+          "label": "Region 6 · Abyssal Rift (NEU · Mystisch-gruseliger Tiefsee-Abgrund, 1,35 s)",
+          "path": "assets/audio-candidates/j11_r11_r6_rift.mp3",
+          "source": "ElevenLabs v2 (Runde 11, 1,35 s, -13 LUFS Stereo)",
+          "notes": "Tiefsee-Sonar-Void-Drop mit unheimlichen Unterwasser-Kristall-Echos (komplett ohne Brass-Furz)."
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_1_COMMON",
+      "title": "Paar 1 · Common / Uncommon (Holzflöte + Marimba · C-Dur)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c10_bite_splash_01.mp3",
+      "candidates": [
+        {
+          "id": "pair_01_common_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Holzflöte & Marimba (C5→E5→G5)",
+          "path": "assets/audio-candidates/pair_01_common_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Leichter Wasser-Platscher + fröhliche offene C-Dur-Frage."
+        },
+        {
+          "id": "pair_01_common_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Holzflöte & Marimba (G5→A5→C6!)",
+          "path": "assets/audio-candidates/pair_01_common_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Knackiger Anhieb + nahtlose Auflösung auf strahlendes C6."
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_2_RARE",
+      "title": "Paar 2 · Rare (Kleine helle Trompete + Kristall-Glocke · D-Dur)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c10_bite_splash_03.mp3",
+      "candidates": [
+        {
+          "id": "pair_02_rare_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Kleine Trompete & Kristall (D5→F#5→A5)",
+          "path": "assets/audio-candidates/pair_02_rare_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Spritziger Wasserbruch + helle D-Dur-Trompeten-Frage."
+        },
+        {
+          "id": "pair_02_rare_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Trompete & Kristall-Glitzer (A5→B5→D6!)",
+          "path": "assets/audio-candidates/pair_02_rare_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Ruten-Snap + strahlende D-Dur-Auflösung mit Kristall-Funkeln."
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_3_EXOTIC",
+      "title": "Paar 3 · Exotic (Abenteuer-Trompete + Tropen-Harfe · F-Dur)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c11_bite_epic_01.mp3",
+      "candidates": [
+        {
+          "id": "pair_03_exotic_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Abenteuer-Trompete & Harfe (F4→A4→C5→E5)",
+          "path": "assets/audio-candidates/pair_03_exotic_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Kräftiger Wasserbruch + spannend offene F-Dur-Leitton-Frage (E5!)."
+        },
+        {
+          "id": "pair_03_exotic_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Trompete & Harfe (F5→A5→C6!)",
+          "path": "assets/audio-candidates/pair_03_exotic_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Nahtlose Auflösung vom Leitton E5 direkt auf F5→A5→C6 mit Glitzer!"
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_4_LEGENDARY",
+      "title": "Paar 4 · Legendary (Mächtiges Waldhorn + Tuba · G-Moll → G-Dur)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c11_bite_epic_02.mp3",
+      "candidates": [
+        {
+          "id": "pair_04_legendary_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Waldhorn & Tuba (G3→D4→F4→G4)",
+          "path": "assets/audio-candidates/pair_04_legendary_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Wuchtiger Splash + heroisches tiefes Waldhorn & Tuba-Fundament."
+        },
+        {
+          "id": "pair_04_legendary_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Goldener G-Dur-Durchbruch (A4→B4→D5→G5!)",
+          "path": "assets/audio-candidates/pair_04_legendary_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Kraftvoller Anhieb + majestätischer Moll-zu-Dur-Durchbruch."
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_5_MYTHIC",
+      "title": "Paar 5 · Mythic (Orchester-Horn + Glocken + Chor-Pad · D-Moll → D-Dur)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c11_bite_epic_03.mp3",
+      "candidates": [
+        {
+          "id": "pair_05_mythic_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Tiefes Horn, Glocken & Chor (D3→A3→C4→E4)",
+          "path": "assets/audio-candidates/pair_05_mythic_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Donnernder Wasserbruch + düster-mystisches D-Moll-Orchester."
+        },
+        {
+          "id": "pair_05_mythic_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Monumentale D-Dur-Erlösung (F#4→A4→D5!)",
+          "path": "assets/audio-candidates/pair_05_mythic_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Nahtlose Auflösung vom E4 ins leuchtende F#4→A4→D5 mit Chor & Glocken!"
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_6_ANCIENT",
+      "title": "Paar 6 · Ancient (Klangschalen, Tempel-Gongs & Stein-Chimes · C-Dorisch)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c12_bite_deep_01.mp3",
+      "candidates": [
+        {
+          "id": "pair_06_ancient_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Klangschalen & Tempel-Gong (C3→G3→Bb3→C4)",
+          "path": "assets/audio-candidates/pair_06_ancient_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Tiefer Wasserbruch + urtümliche schwebende Tempel-Klangschalen (0 Standard-Instrumente!)."
+        },
+        {
+          "id": "pair_06_ancient_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Majestätische Stein-Resonanz (D4→G4→C5!)",
+          "path": "assets/audio-candidates/pair_06_ancient_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Uralte dorische Auflösung mit strahlender hoher Klangschale & Stein-Chimes."
+        }
+      ]
+    },
+    {
+      "id": "R11_PAIR_7_ABYSSAL",
+      "title": "Paar 7 · Abyssal (100 % Mystisch · Biolumineszenz-Wellen & Sub-Äther · A-Ätherisch)",
+      "mode": "pair",
+      "category": "bite",
+      "currentPath": "assets/audio/sfx/c12_bite_deep_02.mp3",
+      "candidates": [
+        {
+          "id": "pair_07_abyssal_bite",
+          "role": "bite",
+          "label": "1. Biss (Call) · Biolumineszenz & Sub-Äther (A2→E3→G3→B3)",
+          "path": "assets/audio-candidates/pair_07_abyssal_bite.mp3",
+          "source": "Call-and-Response Präzisions-DSP + PD-Wasserbruch (-12 LUFS Stereo)",
+          "notes": "Abgrundtiefer sauberer Sinus-Äther + flüssige Biolumineszenz-Kristallwellen."
+        },
+        {
+          "id": "pair_07_abyssal_perfect",
+          "role": "perfect",
+          "label": "2. Perfect Anhieb (Response) · Kristalline Sternen-Auflösung (C4→E4→A4→E5!)",
+          "path": "assets/audio-candidates/pair_07_abyssal_perfect.mp3",
+          "source": "Call-and-Response Präzisions-DSP + Ruten-Anhieb (-12 LUFS Stereo)",
+          "notes": "Übernatürliche schwebende Auflösung aus der Tiefsee ins strahlende Sternenlicht."
         }
       ]
     }

@@ -42,6 +42,8 @@
   let loopState = {}
 
   let activeAudio = null
+  let pairSecondAudio = null
+  let pairTimer = 0
   let activeKey = null
   let activeProgressEl = null
   let activeCardEl = null
@@ -126,6 +128,20 @@
         playEscalationBtn.textContent = 'Alle Seltenheiten nacheinander abspielen'
         escalationStatusEl.textContent = 'Spielt alle Anbiss-Seltenheiten nacheinander ab, um die Steigerung zu pruefen.'
       }
+    }
+    if (pairTimer) {
+      clearTimeout(pairTimer)
+      pairTimer = 0
+    }
+    if (pairSecondAudio) {
+      try {
+        pairSecondAudio.pause()
+        pairSecondAudio.currentTime = 0
+        pairSecondAudio.src = ''
+      } catch {
+        // Ignore cleanup errors
+      }
+      pairSecondAudio = null
     }
     if (progressRaf) {
       cancelAnimationFrame(progressRaf)
@@ -232,6 +248,54 @@
         errorEl.classList.add('is-visible')
       }
       if (typeof onEnded === 'function') onEnded()
+    })
+  }
+
+  function playPairSequence({ key, biteUrl, perfectUrl, btnEl, cardEl }) {
+    if (activeKey === key) {
+      stopAllAudio(true)
+      return
+    }
+    stopAllAudio(true)
+
+    const biteAudio = new Audio(normalizeAssetUrl(biteUrl))
+    biteAudio.volume = getMasterVolume()
+    activeAudio = biteAudio
+    activeKey = key
+    activeBtnEl = btnEl || null
+    activeCardEl = cardEl || null
+
+    if (activeBtnEl) {
+      activeBtnEl.classList.add('is-playing')
+      const labelSpan = activeBtnEl.querySelector('.play-btn-text')
+      if (labelSpan) labelSpan.textContent = 'Stopp (1. Biss...)'
+    }
+    if (activeCardEl) activeCardEl.classList.add('is-playing-card')
+
+    biteAudio.play().then(() => {
+      if (activeKey !== key) return
+      pairTimer = setTimeout(() => {
+        pairTimer = 0
+        if (activeKey !== key) return
+        const perfAudio = new Audio(normalizeAssetUrl(perfectUrl))
+        perfAudio.volume = getMasterVolume()
+        pairSecondAudio = perfAudio
+        if (activeBtnEl) {
+          const labelSpan = activeBtnEl.querySelector('.play-btn-text')
+          if (labelSpan) labelSpan.textContent = 'Stopp (2. Perfect!)'
+        }
+        perfAudio.addEventListener('ended', () => {
+          if (activeKey === key) stopAllAudio(false)
+        }, { once: true })
+        perfAudio.addEventListener('error', () => {
+          if (activeKey === key) stopAllAudio(false)
+        }, { once: true })
+        perfAudio.play().catch(() => {
+          if (activeKey === key) stopAllAudio(false)
+        })
+      }, 850)
+    }).catch(() => {
+      if (activeKey === key) stopAllAudio(false)
     })
   }
 
@@ -494,24 +558,50 @@
 
       const modeBadge = document.createElement('span')
       modeBadge.className = 'mode-badge'
-      modeBadge.textContent = group.mode === 'loop' ? 'Loop' : 'One-Shot'
+      modeBadge.textContent = group.mode === 'pair' ? 'Call & Response' : group.mode === 'loop' ? 'Loop' : 'One-Shot'
 
       titleWrap.append(idBadge, titleEl, modeBadge)
 
       const headerActions = document.createElement('div')
       headerActions.className = 'group-header-actions'
 
-      const loopLabel = document.createElement('label')
-      loopLabel.className = 'loop-toggle'
-      const loopInput = document.createElement('input')
-      loopInput.type = 'checkbox'
-      loopInput.checked = loopState[group.id]
-      loopInput.addEventListener('change', () => {
-        loopState[group.id] = loopInput.checked
-        if (activeAudio && activeCardEl === card) activeAudio.loop = loopInput.checked
-      })
-      loopLabel.append(loopInput, document.createTextNode('Loop'))
-      headerActions.append(loopLabel)
+      const isPairGroup = group.mode === 'pair'
+      const candidates = Array.isArray(group.candidates) ? group.candidates : []
+      if (isPairGroup && candidates.length >= 2) {
+        const biteCand = candidates.find(c => c.role === 'bite') || candidates[0]
+        const perfCand = candidates.find(c => c.role === 'perfect') || candidates[1]
+        const pairBtn = document.createElement('button')
+        pairBtn.type = 'button'
+        pairBtn.className = 'play-btn btn-primary'
+        const idlePairLabel = 'Zusammenspiel testen (Biss -> 0,85 s -> Perfect)'
+        pairBtn.dataset.idleLabel = idlePairLabel
+        const pairText = document.createElement('span')
+        pairText.className = 'play-btn-text'
+        pairText.textContent = idlePairLabel
+        pairBtn.append(pairText)
+        pairBtn.addEventListener('click', () => {
+          playPairSequence({
+            key: 'pair:' + group.id,
+            biteUrl: biteCand.path,
+            perfectUrl: perfCand.path,
+            btnEl: pairBtn,
+            cardEl: card,
+          })
+        })
+        headerActions.append(pairBtn)
+      } else {
+        const loopLabel = document.createElement('label')
+        loopLabel.className = 'loop-toggle'
+        const loopInput = document.createElement('input')
+        loopInput.type = 'checkbox'
+        loopInput.checked = loopState[group.id]
+        loopInput.addEventListener('change', () => {
+          loopState[group.id] = loopInput.checked
+          if (activeAudio && activeCardEl === card) activeAudio.loop = loopInput.checked
+        })
+        loopLabel.append(loopInput, document.createTextNode('Loop'))
+        headerActions.append(loopLabel)
+      }
 
       if (group.currentPath) {
         const currentBtn = document.createElement('button')
@@ -545,7 +635,6 @@
       candidatesRow.className = 'candidates-row'
       const candidateBoxes = []
 
-      const candidates = Array.isArray(group.candidates) ? group.candidates : []
       candidates.forEach((cand, idx) => {
         const choiceTag = '#' + (idx + 1)
         const box = document.createElement('div')
@@ -615,15 +704,26 @@
       const choiceGroup = document.createElement('div')
       choiceGroup.className = 'choice-group'
 
-      const optionDefs = candidates.map((_, idx) => ({
-        value: '#' + (idx + 1),
-        label: '#' + (idx + 1),
-        isReject: false,
-      }))
-      if (group.currentPath) {
-        optionDefs.push({ value: 'Aktuell', label: 'Aktuell behalten', isReject: false })
+      const optionDefs = isPairGroup
+        ? [
+          { value: 'Paar passt', label: 'Paar passt', isReject: false },
+          { value: 'Neu machen', label: 'Neu machen', isReject: true },
+        ]
+        : [
+          ...candidates.map((_, idx) => ({
+            value: '#' + (idx + 1),
+            label: '#' + (idx + 1),
+            isReject: false,
+          })),
+          ...(group.currentPath ? [{ value: 'Aktuell', label: 'Aktuell behalten', isReject: false }] : []),
+          { value: 'Keiner passt', label: 'Keiner passt', isReject: true },
+        ]
+
+      if (isPairGroup) {
+        const v = candidatesState.choices[group.id]
+        card.classList.toggle('is-verdict-ok', v === 'Paar passt')
+        card.classList.toggle('is-verdict-redo', v === 'Neu machen')
       }
-      optionDefs.push({ value: 'Keiner passt', label: 'Keiner passt', isReject: true })
 
       const choiceButtons = []
       for (const opt of optionDefs) {
@@ -644,6 +744,11 @@
           }
           for (const cb of candidateBoxes) {
             cb.box.classList.toggle('is-selected', candidatesState.choices[group.id] === cb.tag)
+          }
+          if (isPairGroup) {
+            const v = candidatesState.choices[group.id]
+            card.classList.toggle('is-verdict-ok', v === 'Paar passt')
+            card.classList.toggle('is-verdict-redo', v === 'Neu machen')
           }
           updateFooter()
         })
@@ -970,6 +1075,7 @@
     const vol = Number(volumeSliderEl.value)
     volumeValEl.textContent = vol + '%'
     if (activeAudio) activeAudio.volume = getMasterVolume()
+    if (pairSecondAudio) pairSecondAudio.volume = getMasterVolume()
     saveStoredVolume(vol)
   })
 
