@@ -6,14 +6,14 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-CnyjAe9x.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-core-DHAVjNW7.js">
-    <link rel="modulepreload" crossorigin href="./assets/three-runtime-CV6LFWVf.js">
-    <link rel="modulepreload" crossorigin href="./assets/catalog-CnDmVLHG.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-C6UhYalO.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-CSSS5sSz.js">
-    <link rel="modulepreload" crossorigin href="./assets/overlays-CVQ3ja0f.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BEAC1xvD.css">
+    <script type="module" crossorigin src="./assets/index-2LhFiDYD.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-core-DFpl-jYX.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-runtime-DyOXHlrJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/catalog-DTfxEwxo.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-BMhSm20_.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-BWOS6BNV.js">
+    <link rel="modulepreload" crossorigin href="./assets/overlays-DOnPaAFA.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CvZqsWV1.css">
   </head>
   <body>
     <main>
@@ -29,7 +29,6 @@
           <button type="button" class="arcade-secondary arcade-plate" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><i class="pause-icon" aria-hidden="true"></i></button>
         </div>
       </header>
-      <button id="bite-vibration" class="arcade-secondary arcade-plate" type="button" aria-label="Vibration ON" aria-pressed="true" hidden><svg class="vib-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M3 8v8M21 8v8"/></svg><span class="vib-label">Vibration </span><strong id="vibration-state">On</strong></button>
       <div id="camera-zoom-controls" role="group" aria-label="Camera zoom" hidden>
         <button type="button" id="zoom-in-btn" aria-label="Zoom in">+</button>
         <button type="button" id="zoom-out-btn" aria-label="Zoom out">−</button>
@@ -71,7 +70,7 @@
           <strong id="equipment" class="arcade-tag"></strong>
           <div class="panel-links">
             <button type="button" id="world-interaction" class="arcade-secondary" hidden></button>
-            <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Raise Anchor</button>
+            <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Sail</button>
           </div>
         </div>
         <div id="cast-timing" hidden aria-label="Cast timing"><div id="cast-zone"></div><i id="cast-needle"></i></div>
@@ -80,8 +79,8 @@
           <span><strong id="hook-clock" class="arcade-number" role="timer"></strong> Time Left</span>
           <span><strong id="snap-risk" class="arcade-number"></strong> Snap Risk / s</span>
         </div>
-        <button type="button" id="release-catch" class="release-catch" hidden aria-label="Release – hold to release">
-          <span class="release-catch-ring" aria-hidden="true"><span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13c3.2-3.4 7.6-4.4 12.2-1.8 1.5-.9 2.7-1.9 3.8-3.2-.5 2.4-.5 4.8 0 7.2-1.1-1.3-2.3-2.3-3.8-3.2-4.6 2.6-9 1.6-12.2-1.8Z"/><path d="M9.5 11.4h.01"/><path d="M5 18.5c2.2 1.2 4.8 1.2 7 0s4.8-1.2 7 0"/></svg></span></span>
+        <button type="button" id="release-catch" class="release-catch" hidden aria-label="Release - hold to release">
+          <span class="release-catch-ring" aria-hidden="true"><span><svg viewBox="0 0 24 24" width="21" height="21" fill="none"><path d="M19.8 11.4c-2.2-3.4-5.7-4.8-9.2-3.8-1.5.4-2.8 1.2-3.9 2.3L3.2 7.6c-.4-.2-.8.1-.7.6l.9 3.2-.9 3.2c-.1.5.3.8.7.6l3.5-2.3c1.1 1.1 2.4 1.9 3.9 2.3 3.5 1 7-.4 9.2-3.8.2-.3.2-.7 0-1Zm-4.2.5a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Z" fill="currentColor"/><path d="M3.5 18.8c1.7-1.2 3.3-1.2 5 0 1.7 1.2 3.3 1.2 5 0 1.7-1.2 3.3-1.2 5 0 1 .7 1.7.9 2.5.8" stroke="#64f4d8" stroke-width="2.1" stroke-linecap="round"/></svg></span></span>
           <span class="release-catch-copy"><strong>Release</strong><small>Hold to release</small></span>
         </button>
         <div class="actions">
@@ -122,13 +121,23 @@
               <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" aria-label="Ambience volume">
               <output id="audio-value-ambience" class="pause-audio-value" for="audio-slider-ambience">75%</output>
             </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-dialogue" class="pause-audio-label">Dialogue</label>
+              <input id="audio-slider-dialogue" class="pause-audio-slider" data-audio-bus="dialogue" type="range" min="0" max="100" step="1" value="85" aria-label="Dialogue volume">
+              <output id="audio-value-dialogue" class="pause-audio-value" for="audio-slider-dialogue">85%</output>
+            </div>
           </section>
           <div class="pause-choices">
             <button type="button" id="menu-gear" class="arcade-secondary">Bag &amp; Gear</button>
             <button type="button" id="menu-map" class="arcade-secondary">World Map</button>
-            <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">Replay Tutorial</button>
             <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>Vibration: On</button>
           </div>
+          <details id="pause-more-drawer" class="later-unlocks-drawer pause-more-drawer">
+            <summary>Save &amp; Options</summary>
+            <div id="pause-more-body" class="later-unlocks-body">
+              <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">Replay Tutorial</button>
+            </div>
+          </details>
         </div>
       </dialog>
       <p id="load-status" role="status">Loading Tropical Bay …</p>
