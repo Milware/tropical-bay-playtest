@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>There's always a bigger Fish</title>
+    <link rel="icon" href="data:,">
+    <script src="https://www.youtube.com/game_api/v1"></script>
+    <script type="module" crossorigin src="./assets/index-DBLvyiEf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-core-DFpl-jYX.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-runtime-DyOXHlrJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/catalog-B-crCitP.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-ByK1slzE.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-gn8576qa.js">
+    <link rel="modulepreload" crossorigin href="./assets/overlays-NBdsydt6.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-PWkiFJ7-.css">
+  </head>
+  <body>
+    <main>
+      <canvas id="waterfront" aria-label="Beach and fishing pier in Tropical Bay"></canvas>
+      <canvas id="tutorial-prologue" aria-label="Offshore boat voyage with legendary rod" hidden></canvas>
+      <canvas id="bite-effects" aria-hidden="true" hidden></canvas>
+      <header>
+        <button type="button" id="open-map" class="location arcade-plate" aria-label="Open Map" aria-haspopup="dialog" disabled><img class="hud-pixel-icon location-icon" src="data:image/webp;base64,UklGRvQDAABXRUJQVlA4TOgDAAAvP8APEMfAJgDAJLPLff9eAtCDJsQgGiVcT79GEaYBAKTB9SOSR+7kjv3g2ZJrZhvZVircpQRrgD6ItGP6YX6miYCgyP/Roint0mTtsjltdePx/Z/8Q+f1yg90fq9juM3V71+vilxOdVD9VUSOQ54nDgWUhAxBEmZOb486LQkGbRtJUjr/zPInfDoOEf0PgDj84xBmkK435e6tJ7m39NwzzfQ8gT/AkyRJjmzbtiVqHplj4bVLe/e/eRijzAw3KYQn3KgaERPwA/9Hh12gBv5b2Jc4QDlX+XlePFUAnDPn8XlznkYIiF749tPCftoS1vqvM34WDQn3vcqnW6Iki1z68wbs1xqnHPqaj0jfKbHYr8C+Bdxv57eJOOdijAQwMVXUfnMbb9K9BVkH5nnbvmYqzra2JG+QvmLoe6OBefFrAwQSwuvtK6ZzPs1txa6XJpexFcvw+njF+PV9qIxauNucJUhBJW/oieF8SsYgYa1MGXS2ksgbp7Cdkm0j+ECwIoVB3lrDSqLhJoQgQk6xgW7IG5IQgL5eSTJZD5s5ERB9nd0Azl1AqCxsCNhyrFfV2c5g3SYh3Lc13K1R9QoCF4BkNhXWQY4JZDHHzksDEgjGWw45QsIx8RBmgc+VZBQER5g/uCfhfg4EA1W7nacU9goJI2WduNKQI8cAJIGURXzmKARGQvgH/GLuCceEpQABQ3i2xIMbhBiB79kXj5vAztNOmBIJgRT8DHB9TASIvRf6GA2zEsMC2gPsjx0NtRfNkxNuxnAIFMu//10uKwGEGK6Fz+RUYA7HgH7PX/4OzLG4myCvHaxDWDb8ZQDnbTtkBeHVrh719udAf/ctd7N4cQH6zM1sI3/94Te/HisBQYE8E6kbT7f/+O7bb3/1m18iyIN74VMF1R7Ee1I//RrgNz+feNRZ8BSSVlm7gIKfWPqANq8sUlf1ILjKKeHXgA0ioNdRjudAeyQBCGQBKOcTf78KgSRjGnnhzIBBICyzQmA/jWuzHGEwnwrQ9twSeTQHgvDtH/YAIW2E5DGQCQENCDk8qD/96TJBiLTI0wKhG5C7WQnwi+odQI28RLA1O3oIj7uNoTRog88FAsLUG90GIAsBYnMTbCCQZwgI9k64XZ0Uj8/p9co0NAjh+ZYHnX6FJAuV25wIZCDavFZAA1Qav853bv9iIBBOhJcrYKoJgByLhpJj2AYC+pqlkEwrdAnj9tWTY2BsqMg7FUyNG8dQm7ORwnOhfKStdXJHuwA8Q4HyiREbtBIe1S6OybuOzTpmIQEOSXh7gF49eicfAQV5yaAo+dAkLT4SKiF8bAiiQiQJgfDRh4dL/m8F" width="32" height="32" alt="" aria-hidden="true"><span id="region-name">Shallow Waters</span></button>
+        <div class="hud-actions">
+          <span class="hud-coins arcade-plate"><i class="coin-icon" aria-hidden="true"></i><strong id="hud-coins">0</strong><span class="visually-hidden"> Coins</span></span>
+          <button type="button" class="arcade-secondary arcade-plate hud-bag" id="open-inventory" aria-label="Bag" aria-haspopup="dialog" disabled><img class="hud-pixel-icon basket-icon" src="data:image/webp;base64,UklGRsYEAABXRUJQVlA4TLoEAAAvP8APEMegJpKt5pNzDhX4wL+Qb4CKCitqItlq2v8/OVMxtChAAFoxghX65IBxJMlpxMwx6KX8w1A2DHaVgKDI/9FijbLMCs7a7mkKxNubMES2AvNAU5zKRCoYrmkKzUagOev/X61M5ZwlxREhgQiGu6c5LUswaBvJkTLXfhQ9f8ANQ0T/J4CfA+4Jlp6A2r55AtEkAbR9vMKSbbtxJEkPACmZ3Dyy3/8SmwpvTBIJ/EF08qhZjiJiApz/MOrTdN7s/8B6/6Lui7GnHfaT/XK/f/qtP6Wmh2laxfi5vIebyzV9Lb0uUtv9a7qr2of9Hua9LYvt9+5IqseM07+ou3fhTx9z34A4l4VfOuKrksZBwCn5HPqYvxJ6YVYbkF8BxmG0EgMv4/UD9GeUMXja+WrpK+d5O9l/vXmvXZb4db9lcZuyU1+Dsgjowflbt8oWt5u362SGsk7O9i2MqFgqf+tWnq957L7rsufsREK6CnAoipxhWjokb2Z40S5rZhgWZZIJgykLUTUCpH+BLYxeFwnBkDH4ehLIx5mTssGRvq4sxuXPxiSxEfaFZI6sDK8uFe83MiW3y0h77VEM8RWzMjxFIVF1WsGphavVeTS8LeOtqNmcLyPM0qF4Xytp7e3he78G+fKgUSXpnfItQIdMAst1Wq5p4Lc7F9tcnh6DMvedlrw/2yCx9JJXZK193eVr5fNFslKvGk/dsCSNsbdW45DhoUozs6JI6RL7/OscmO6LFSYMDtKX1V7kNJOrbZRsMJdL0OjZVM2oaa66x+2zH2V1ltNN48yQ4jRLu4adWE7P6SPFDav265vPZMezybp7qFCvPq+x9YizDM4nxKsE6tFyW4Mu/CybxmQ21SWfTF4kD7b5vvqvx1itsFCEskkt5iKsEf7Clb8c85ObYS777PO8dUrlGXud1d5Y2FeQWeP0K8RknqvIpR/RrE0dvsH6/myKQyGJ6gPZLC7J2ynzJErnunDUafam9Rg7kq3dZgGqGlrqiu10j9surztWD3dF3mciFywVsROl4dGsTa7cYwvNlVkeT+3IwWNj/WzQLb3jdYZH37pppl9htyDa3q2oYjGmfCgE+GaVlpiwBJJrk2Mbkbqb2SuF7iv8nc7wW4QXs1SDfZTHNehMghkOoaYM0yMo1si3pfnZI6Pczei6QlX3oxCk4eW2OzZXXIfHeZphhS8Lwud2Bff33t1Lnz/xWFz7BtlPaMzpDZrlFuGARbMrshl+qO67DMyiUktq1hajJZibhxk+K2e/YqRo4fR7zccyONbpVSvhVgaoqMKwUNeqH7N3K2YEIpY+iJi7wgyhAjRcuBVfiivdchZgqv405uI8zVpQjXNpaDaZVQDkbJcwD7IwvLItQMVd/zTCA5CypMG5ptO4WF0hztUhGNm6zGWt34BcAvNWdM+t7LRL6OtjHb2dq/VklTlqNaGLcKLePJvd1yTExbXgtWR3U5SSCDMYo5ENX0ciDpTtMgiTb0ek0WanTYACwonm5xi2RD8GHylxc2iDsgwFJ23czGsszeqtjscUHx82WGtglenG4lhhLX0eWeLnLFqEp3tuHsyCUVP8xE4NNcptLJWjz3Fi/OyWiD4fUO8D4z+J" width="32" height="32" alt="" aria-hidden="true"><span>Bag</span><em id="hud-bag-badge" class="hud-bag-badge">0/5</em><b id="hud-gear-dot" class="hud-notify-dot" hidden aria-hidden="true">!</b></button>
+          <button type="button" class="arcade-secondary arcade-plate hud-bestiary" id="open-bestiary" aria-label="Bestiary" aria-haspopup="dialog" disabled><img class="hud-pixel-icon book-icon" src="data:image/webp;base64,UklGRsIEAABXRUJQVlA4TLUEAAAvP8APEK/AMJIkJe/u/jjkRdYUsTEOAMDI2fgaufafop2kOJKkBH+5ZnIJkiZvYnCZ/7gI3GASkeKghAEBIAJ/jGBCauyX1ScWgpu6C7x8F3Bo754rOkLQ5kE/YPHZexfwLQBIXdu2bQHGJEYUiKnl/79VMdVSex+Xx4j+Q3AkOW4zQ2FI7pCReDpf+PxfwgvhU7gU/sdABxRV6VTLV+ef60lZ5XbQdHYGIvxLhBOqSJGSuTAiUudxdkZMCTLzt4AzZCmiBYhS2Lbx4GC3HueZ1US1fBU/sahwxrDtndvgaOebUlY3nnaX9XgAEWHads/J6toFImQWMRWr62XKXAr2F3XvOtptMbqMGwLCqlLEyqrGiEjQo9uIeXb4l3BfEi4Z4HWFEPrj33L61jhVemvIRVSuRcQDMSDNn/siozQzsIrldfek0X8iOrpviM4T951YVFaBJ8GLBqrVTFWtUojzMMRIWaTAumLX6J6kWtPQpFpDfCkiEWRY152cO4ZkCYmw1oqYrLrsMAQ8TuC6hvMA3JCCzydKqdqtloiSpjjNJeIRQHV1ywERTvlRo+02FSSiKuRTwHAgN2VeiNOBENC9X5BaTczsvpuNAUiK0Xm6HmCPslyLPYOLo/J9V7n1dklvEYxe6ey6hnAiRES3RFFAulfvmdwxSEP1eWrhhXgEGj1HB/wFFQaGmw7K7WlZ8kLPI47REZWSqLiY1nJLUlcgDCfU9lQpC/EDMHp33EgTIYuoqjAmkepWbiQ6CexpvFQmCC4+ioErEWKWuyISJdbkx4MO7GqZr981ui0z7dBA0pM75situjS5wwHyPIKweOC4+O4qSCQRkctXSWEg9Dh29wO0oP7AcZiySSR11hEOc8/n0Iq4tmUCBmeKLsVAXDs5Uc9N8ZOyPe0iWLktICGNfe3w9geCe4V9KkcYbsBrRYtA8Ieba7S7ptOp6Y7/iNOa5wXFg7JKCf522Kczcu+Mo+RCzg08lJZ6ZpFCcd+3ybhv+0tpOi/xiG7L0YqbsnS41TE+15+wXua788UNBEuqomVanXFzfHH5KyhMW07xd8XhVjURIL9ut98Z95gyEdjzpAX3cWI2lVFVmMK7YWrVUxKVfA2lhZ4RspiNZJoRKYQ5M101MVBWVR7uBYXOzKW4Q0JS9D8waNxVcV7wnEU67GkrPQPkmjuZuUgO5xmPQETgBiDEQAFZRcQKN7flfkdmNVXtyDkDAIbofmcRDnJhFlERzTq23LWCYrfdzVxhqujsFccRkqifEJNsjwKuQc2xNTNTrcwZBpGIxNQlsVKa23JrhdZpI6Cqtx+A4keASxEz1btrs64rgFKso/78/BTmUoq2Zq2pShlWLm5NcLXJvdARFzPT8uNZihvC9jzPNIyDhbW1TNcaoIg1+Zmhj2MbfJqfjFrVbbnrs5ZyBuY3jHybQ34ITK092buXwoAAb3CxucJn1axp7s8X6QWZuZrLtfY2AB0s+at/F64XAALkLGr24m1DB77iKxCJoLNWnQfAHhb+/A0uN46ARIhuBKqqPa2WP8PbaYKDWYQ7K4t8vkd5w0vTXIo4av4e3rowobmriJTP1yhT0zXmzPz5I5bP/1J+AAA=" width="32" height="32" alt="" aria-hidden="true"><span id="hud-bestiary-dot" class="hud-new-dot hud-notify-dot" hidden aria-hidden="true">!</span></button>
+          <button type="button" class="arcade-secondary arcade-plate" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><i class="pause-icon" aria-hidden="true"></i></button>
+        </div>
+      </header>
+      <div id="camera-zoom-controls" role="group" aria-label="Camera zoom" hidden>
+        <button type="button" id="zoom-in-btn" aria-label="Zoom in">+</button>
+        <button type="button" id="zoom-out-btn" aria-label="Zoom out">−</button>
+      </div>
+      <div id="bite-cue" aria-hidden="true" hidden>BITE!</div>
+      <section id="catch" hidden aria-labelledby="fish-name">
+        <div class="catch-aura" aria-hidden="true"><div class="catch-outer-sparks"></div></div>
+        <div class="catch-face">
+          <small id="rarity" class="arcade-tag"></small>
+          <div class="arcade-stage catch-stage">
+            <div class="catch-foil" aria-hidden="true"></div>
+            <div class="catch-particles" aria-hidden="true"></div>
+            <canvas id="fish-image" aria-hidden="true" width="216" height="96"></canvas>
+          </div>
+          <h1 id="fish-name"></h1><p id="fish-value"></p>
+        </div>
+      </section>
+      <section id="make-room-sheet" class="make-room-sheet" role="dialog" aria-modal="true" aria-labelledby="make-room-title" hidden></section>
+      <div id="fish-cue" role="status" hidden><strong id="cue-title" class="arcade-title"></strong><small id="cue-detail" class="arcade-plate"></small></div>
+      <aside id="drill" hidden aria-label="Fishing reel">
+        <span class="tension-title" aria-hidden="true">LINE TENSION</span>
+        <div class="rod-face">
+          <div class="rod-tip" aria-hidden="true"></div>
+          <div id="tension-gauge" role="meter" aria-label="Line tension" aria-valuemin="0" aria-valuemax="100">
+            <b class="danger-mark" aria-hidden="true">!</b>
+            <span class="tension-zone-label is-snap" aria-hidden="true">SNAP!</span>
+            <span class="tension-zone-label is-safe" aria-hidden="true">SAFE</span>
+            <div id="needle"></div>
+          </div>
+          <div class="spool" aria-hidden="true"><i id="crank"></i></div>
+        </div>
+        <div id="readout"><span>Reeled</span><strong id="catch-value">0%</strong>
+          <div id="catch-meter" role="progressbar" aria-label="Reeled" aria-valuemin="0" aria-valuemax="100"><div id="catch-fill"></div></div>
+        </div>
+      </aside>
+      <div id="panel" hidden>
+        <div id="boat-hud" hidden></div>
+        <div class="panel-top">
+          <strong id="equipment" class="arcade-tag"></strong>
+          <div class="panel-links">
+            <button type="button" id="world-interaction" class="arcade-secondary" hidden></button>
+            <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Sail</button>
+          </div>
+        </div>
+        <div id="cast-timing" hidden aria-label="Cast timing"><div id="cast-zone"></div><i id="cast-needle"></i></div>
+        <p id="hint" role="status"><strong id="gesture-title" hidden></strong> <span id="hint-text"></span></p>
+        <div id="drill-stats" hidden>
+          <span><strong id="hook-clock" class="arcade-number" role="timer"></strong> Time Left</span>
+          <span><strong id="snap-risk" class="arcade-number"></strong> Snap Risk / s</span>
+        </div>
+        <button type="button" id="release-catch" class="release-catch" hidden aria-label="Release - hold to release">
+          <span class="release-catch-ring" aria-hidden="true"><span><svg viewBox="0 0 24 24" width="21" height="21" fill="none"><path d="M19.8 11.4c-2.2-3.4-5.7-4.8-9.2-3.8-1.5.4-2.8 1.2-3.9 2.3L3.2 7.6c-.4-.2-.8.1-.7.6l.9 3.2-.9 3.2c-.1.5.3.8.7.6l3.5-2.3c1.1 1.1 2.4 1.9 3.9 2.3 3.5 1 7-.4 9.2-3.8.2-.3.2-.7 0-1Zm-4.2.5a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3Z" fill="currentColor"/><path d="M3.5 18.8c1.7-1.2 3.3-1.2 5 0 1.7 1.2 3.3 1.2 5 0 1.7-1.2 3.3-1.2 5 0 1 .7 1.7.9 2.5.8" stroke="#64f4d8" stroke-width="2.1" stroke-linecap="round"/></svg></span></span>
+          <span class="release-catch-copy"><strong>Release</strong><small>Hold to release</small></span>
+        </button>
+        <div class="actions">
+          <button id="action" type="button" class="arcade-primary"></button>
+          <button id="catch-make-room-btn" type="button" class="arcade-secondary catch-make-room-btn" hidden>Make Room</button>
+        </div>
+      </div>
+      <div id="tutorial-overlay" aria-live="polite" hidden>
+        <div id="tutorial-hud">
+          <div id="tutorial-goal" hidden></div>
+          <div id="tutorial-coach" hidden></div>
+        </div>
+        <div id="tutorial-world-arrow" class="tutorial-arrow" hidden></div>
+        <div id="tutorial-screen-arrow" class="tutorial-arrow" hidden></div>
+      </div>
+      <section id="tutorial-story" aria-live="polite" hidden></section>
+      <dialog id="game-menu" class="harbor-menu"></dialog>
+      <dialog id="arcade-menu" aria-labelledby="menu-title">
+        <div class="menu-body">
+          <div class="menu-header">
+            <h2 id="menu-title" class="arcade-title">Pause</h2>
+            <button type="button" id="menu-close" class="arcade-secondary" aria-label="Close menu">×</button>
+          </div>
+          <button type="button" id="menu-action" class="arcade-primary">Resume</button>
+          <section class="pause-audio-mixer" aria-label="Audio Volume">
+            <div class="pause-audio-row">
+              <label for="audio-slider-music" class="pause-audio-label">Music</label>
+              <input id="audio-slider-music" class="pause-audio-slider" data-audio-bus="music" type="range" min="0" max="100" step="1" value="75" aria-label="Music volume">
+              <output id="audio-value-music" class="pause-audio-value" for="audio-slider-music">75%</output>
+            </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-sfx" class="pause-audio-label">Sound Effects</label>
+              <input id="audio-slider-sfx" class="pause-audio-slider" data-audio-bus="sfx" type="range" min="0" max="100" step="1" value="85" aria-label="Sound Effects volume">
+              <output id="audio-value-sfx" class="pause-audio-value" for="audio-slider-sfx">85%</output>
+            </div>
+            <div class="pause-audio-row">
+              <label for="audio-slider-ambience" class="pause-audio-label">Ambience</label>
+              <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" aria-label="Ambience volume">
+              <output id="audio-value-ambience" class="pause-audio-value" for="audio-slider-ambience">75%</output>
+            </div>
+          </section>
+          <div class="pause-choices">
+            <button type="button" id="menu-gear" class="arcade-secondary">Bag &amp; Gear</button>
+            <button type="button" id="menu-map" class="arcade-secondary">World Map</button>
+            <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>Vibration: On</button>
+          </div>
+          <details id="pause-more-drawer" class="later-unlocks-drawer pause-more-drawer">
+            <summary>Save &amp; Options</summary>
+            <div id="pause-more-body" class="later-unlocks-body">
+              <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">Replay Tutorial</button>
+            </div>
+          </details>
+        </div>
+      </dialog>
+      <p id="load-status" role="status">Loading Tropical Bay …</p>
+    </main>
+  </body>
+</html>
