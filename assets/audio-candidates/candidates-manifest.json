@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-08 (Runde 5 · Allerletzter Feinschliff: C13 Perfect & Poor — 223/225 bereits freigegeben!)",
+  "approvedRound1": [
+    "15/15 Prio-1",
+    "J06",
+    "J09",
+    "J11",
+    "A12",
+    "A13",
+    "C03",
+    "C18 (#2)",
+    "D03",
+    "D16",
+    "E07",
+    "E08"
+  ],
+  "groups": [
+    {
+      "id": "R5_C13",
+      "title": "Runde 5 (Letzte Gruppe!) · C13 Anhieb (Perfect / Good [OK] / Poor)",
+      "mode": "oneshot",
+      "currentPath": "assets/audio/sfx/c13_strike_02.mp3",
+      "candidates": [
+        {
+          "id": "r5_c13_perfect",
+          "label": "Take 1 · Perfect (Strahlendes C-Dur Kristall-Arpeggio C6→E6→G6→C7)",
+          "path": "assets/audio/sfx/c13_strike_01.mp3",
+          "source": "Präzisions-Musik-DSP (-13 LUFS Stereo)",
+          "notes": "Knackiger Anhieb-Zug + mathematisch gestimmtes, unverkennbar positives C-Dur-Kristall-Arpeggio."
+        },
+        {
+          "id": "r5_c13_good",
+          "label": "Take 2 · Good (Bereits freigegeben — unverändert)",
+          "path": "assets/audio/sfx/c13_strike_02.mp3",
+          "source": "Freigegeben (Runde 4)",
+          "notes": "Zum direkten Vergleich zwischen Perfect und Poor."
+        },
+        {
+          "id": "r5_c13_poor",
+          "label": "Take 3 · Poor (Tiefes absteigendes Marimba Da-Dumm / Womp-Womp)",
+          "path": "assets/audio/sfx/c13_strike_03.mp3",
+          "source": "Präzisions-Musik-DSP (LPF 1,8 kHz, -13 LUFS Mono)",
+          "notes": "Zwei klar absteigende tiefe Moll-/Tritonus-Töne (Eb4 → A3-Bend auf G3), charmant-negativ."
+        }
+      ]
+    }
+  ]
+}

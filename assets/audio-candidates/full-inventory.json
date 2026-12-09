@@ -1,0 +1,1821 @@
+{
+  "generatedAt": "2026-12-08 (Final)",
+  "totalItems": 111,
+  "totalFiles": 219,
+  "categories": [
+    {
+      "id": "music",
+      "label": "Soundtracks",
+      "items": [
+        {
+          "id": "ST01",
+          "title": "Harbor & Shallow Waters",
+          "bus": "music",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Track A",
+              "path": "assets/audio/music/st01_harbor.mp3"
+            },
+            {
+              "label": "Track B",
+              "path": "assets/audio/music/st01_harbor_02.mp3"
+            },
+            {
+              "label": "Track C",
+              "path": "assets/audio/music/st01_harbor_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ST02",
+          "title": "Amber Shoals & Coral Reef",
+          "bus": "music",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Track A",
+              "path": "assets/audio/music/st02_amber_reef.mp3"
+            },
+            {
+              "label": "Track B",
+              "path": "assets/audio/music/st02_amber_reef_02.mp3"
+            },
+            {
+              "label": "Track C",
+              "path": "assets/audio/music/st02_amber_reef_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ST03",
+          "title": "Open Ocean & Phantom Fog Sea",
+          "bus": "music",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Track",
+              "path": "assets/audio/music/st03_ocean_fog.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ST04",
+          "title": "Strange Waters & The Abyssal Rift",
+          "bus": "music",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Track",
+              "path": "assets/audio/music/st04_strange_rift.mp3"
+            }
+          ]
+        },
+        {
+          "id": "ST05",
+          "title": "Pirate Raid",
+          "bus": "music",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Track",
+              "path": "assets/audio/music/st05_pirate.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 9
+    },
+    {
+      "id": "jingles",
+      "label": "Jingles",
+      "items": [
+        {
+          "id": "J01",
+          "title": "Catch Stinger: Common / Uncommon",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/jingles/j01_catch_common.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/jingles/j01_catch_common_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J02",
+          "title": "Catch Stinger: Rare",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j02_catch_rare.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J03",
+          "title": "Catch Stinger: Exotic",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j03_catch_exotic.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J04",
+          "title": "Catch Stinger: Legendary",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j04_catch_legendary.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J05",
+          "title": "Catch Stinger: Mythic",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j05_catch_mythic.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J06",
+          "title": "Catch Stinger: Ancient / Abyssal",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/jingles/j06_catch_ancient.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/jingles/j06_catch_abyssal.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J07",
+          "title": "New Bestiary Entry / Record",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j07_new_record.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J08",
+          "title": "Treasure Chest: Standard Reward",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j08_chest_standard.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J09",
+          "title": "Treasure Chest: Grand Prize / Unique Gear",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j09_chest_grand.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J10",
+          "title": "Captain Wheel Win",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/jingles/j10_wheel_win_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/jingles/j10_wheel_win_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J11",
+          "title": "Chapter / New Region / Unlock Toast",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j11_region_unlock.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J12",
+          "title": "Pirate Combat: Victory",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j12_pirate_victory.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J13",
+          "title": "Pirate Combat: Escaped",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j13_pirate_escaped.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J14",
+          "title": "Pirate Combat: Boat Sunk",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Jingle",
+              "path": "assets/audio/jingles/j14_pirate_sunk.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J15",
+          "title": "Major Building Milestone / Player Level-Up",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/jingles/j15_milestone_levelup_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/jingles/j15_milestone_levelup_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "J16",
+          "title": "Rival Duel: Win / Loss",
+          "bus": "music",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/jingles/j16_duel_outcome_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/jingles/j16_duel_outcome_02.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 21
+    },
+    {
+      "id": "ambience",
+      "label": "Ambience",
+      "items": [
+        {
+          "id": "A01",
+          "title": "Pier & Shallow Waters",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a01_pier_shallows.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A02",
+          "title": "Village Plaza & Harbor Market",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a02_village_plaza.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A03",
+          "title": "Harbor Workshops & Aquarium",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/ambience/a03_harbor_ops_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/ambience/a03_harbor_ops_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A04",
+          "title": "Harbor Scatterer (Gulls, Wood Creaks, Rigging)",
+          "bus": "ambience",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/ambience/a04_harbor_scatter_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/ambience/a04_harbor_scatter_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/ambience/a04_harbor_scatter_03.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/ambience/a04_harbor_scatter_04.mp3"
+            },
+            {
+              "label": "Take 5",
+              "path": "assets/audio/ambience/a04_harbor_scatter_05.mp3"
+            },
+            {
+              "label": "Take 6",
+              "path": "assets/audio/ambience/a04_harbor_scatter_06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A05",
+          "title": "Sea Ambience: Amber Shoals",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a05_amber_shoals.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A06",
+          "title": "Sea Ambience: Coral Reef",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a06_coral_reef.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A07",
+          "title": "Sea Ambience: Open Ocean",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a07_open_ocean.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A08",
+          "title": "Sea Ambience: Phantom Fog Sea",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a08_phantom_fog.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A09",
+          "title": "Sea Ambience: Strange Waters",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a09_strange_waters.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A10",
+          "title": "Sea Ambience: The Abyssal Rift",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a10_abyssal_rift.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A11",
+          "title": "Boat Wake & Sea Breeze",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a11_boat_wake.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A12",
+          "title": "Boat Motor: Skiff to Vessel",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/ambience/a12_boat_motor_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/ambience/a12_boat_motor_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "A13",
+          "title": "Deep-Sea Ship Turbine",
+          "bus": "ambience",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Loop",
+              "path": "assets/audio/ambience/a13_deep_ship_engine.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 20
+    },
+    {
+      "id": "fishing",
+      "label": "Angeln (C)",
+      "items": [
+        {
+          "id": "C01",
+          "title": "Equip Rod / Bait / Bobber",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c01_equip_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c01_equip_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C02",
+          "title": "Cast Charge Tension",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/c02_cast_charge.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C03",
+          "title": "Cast Cancel",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/c03_cast_cancel.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C04",
+          "title": "Cast Whoosh & Line Fly",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c04_cast_whoosh_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c04_cast_whoosh_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c04_cast_whoosh_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C05",
+          "title": "Bobber Splash",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c05_bobber_splash_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c05_bobber_splash_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c05_bobber_splash_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C06",
+          "title": "Bubble Hit / Golden Hotspot",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c06_bubble_hit_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c06_bubble_hit_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C07",
+          "title": "Bubble Spawn & Golden Shimmer",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c07_bubble_spawn_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c07_bubble_spawn_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C08",
+          "title": "Toss Chum / Bait",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c08_chum_toss_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c08_chum_toss_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C09",
+          "title": "Nibble (Pre-Bite Tap)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c09_nibble_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c09_nibble_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c09_nibble_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C10",
+          "title": "Bite: Common / Uncommon / Rare",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c10_bite_standard_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c10_bite_standard_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C11",
+          "title": "Bite: Exotic / Legendary / Mythic",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c11_bite_epic_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c11_bite_epic_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c11_bite_epic_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C12",
+          "title": "Bite: Ancient / Abyssal",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c12_bite_deep_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c12_bite_deep_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C13",
+          "title": "Hook Strike: Perfect / Good / Poor",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c13_strike_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c13_strike_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c13_strike_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C14",
+          "title": "Missed Bite Timeout",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/c14_bite_miss.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C15",
+          "title": "Reel Ratchet Click",
+          "bus": "sfx",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Reel Loop",
+              "path": "assets/audio/sfx/c15_reel_loop.mp3",
+              "mode": "loop"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c15_reel_click_01.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c15_reel_click_02.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/sfx/c15_reel_click_03.mp3"
+            },
+            {
+              "label": "Take 5",
+              "path": "assets/audio/sfx/c15_reel_click_04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C16",
+          "title": "Drag Screech / Fish Run",
+          "bus": "sfx",
+          "mode": "loop",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c16_drag_run_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c16_drag_run_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C17",
+          "title": "Line Tension Warning & Relief",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c17_tension_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c17_tension_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C18",
+          "title": "Line Snap",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c18_line_snap_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c18_line_snap_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C19",
+          "title": "Drill Timeout / Empty Reel",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c19_drill_end_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c19_drill_end_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C20",
+          "title": "Fish Breach & Landing Splash",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c20_land_splash_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c20_land_splash_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/c20_land_splash_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C21",
+          "title": "Stow Catch (Basket / Cargo)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c21_stow_catch_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c21_stow_catch_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C22",
+          "title": "Basket / Cargo Full",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/c22_hold_full.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C23",
+          "title": "Release / Replace Catch",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c23_release_fish_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c23_release_fish_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "C24",
+          "title": "Tow Giant Catch / Untow",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/c24_tow_line_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/c24_tow_line_02.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 53
+    },
+    {
+      "id": "sea",
+      "label": "Seefahrt & Piraten (D)",
+      "items": [
+        {
+          "id": "D01",
+          "title": "Board & Cast Off",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d01_board_boat_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d01_board_boat_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D02",
+          "title": "Dock & Return to Harbor",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d02_dock_boat_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d02_dock_boat_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D03",
+          "title": "Oar Stroke (Rowboat)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d03_oar_stroke_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d03_oar_stroke_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d03_oar_stroke_03.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/sfx/d03_oar_stroke_04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D04",
+          "title": "Motor Start & Idle Stop",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d04_motor_toggle_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d04_motor_toggle_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "title": "Drop & Raise Anchor",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d05_anchor_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d05_anchor_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "title": "Range Boundary / Rock Bump",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d06_boundary_bump_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d06_boundary_bump_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D07",
+          "title": "Trawl Net Deploy, Winch & Haul",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d07_trawl_net_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d07_trawl_net_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d07_trawl_net_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "title": "Fish Trap Deploy & Collect",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d08_fish_trap_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d08_fish_trap_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d08_fish_trap_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "title": "Crew Hire, Launch & Payout",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d09_crew_ops_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d09_crew_ops_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d09_crew_ops_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "title": "Escort Gunboat Whistle",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d10_escort_gunboat_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d10_escort_gunboat_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "title": "Foghorn Sonar",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d11_foghorn_sonar.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D12",
+          "title": "Abyssal Floodlight Toggle",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d12_abyssal_light.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D13",
+          "title": "Harpoon Battery Shot",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d13_harpoon_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d13_harpoon_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D14",
+          "title": "Pirate Spotted / Alarm Horn",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d14_pirate_alarm_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d14_pirate_alarm_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "title": "Pirate Flee Sprint Boost",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d15_flee_boost_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d15_flee_boost_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "title": "Player Cannon / Broadside",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d16_player_cannon_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d16_player_cannon_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d16_player_cannon_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D17",
+          "title": "Enemy Pirate Cannon",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d17_enemy_cannon_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d17_enemy_cannon_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "title": "Cannonball Water Miss",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d18_cannon_splash_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d18_cannon_splash_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d18_cannon_splash_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "title": "Hull Hit (Wood vs. Armor)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/d19_hull_hit_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/d19_hull_hit_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/d19_hull_hit_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "title": "Critical Hull Creak",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d20_critical_hull.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "title": "Enemy Pirate Ship Sinking",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d21_pirate_sink.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "title": "Player Boat Sinking",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d22_boat_sink.mp3"
+            }
+          ]
+        },
+        {
+          "id": "D23",
+          "title": "Shipyard Repair Hammers",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/d23_shipyard_repair.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 48
+    },
+    {
+      "id": "village",
+      "label": "Shops, Truhen & Dorf (E)",
+      "items": [
+        {
+          "id": "E01",
+          "title": "Fish Sale: Single",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e01_sale_single_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e01_sale_single_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E02",
+          "title": "Fish Sale: Bulk / Bonus",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e02_sale_bulk_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e02_sale_bulk_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E03",
+          "title": "Buy Item (Spend Coins)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e03_buy_item_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e03_buy_item_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E04",
+          "title": "Too Expensive / Purchase Blocked",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/e04_buy_blocked.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E05",
+          "title": "Sell Boat",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/e05_sell_boat.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E06",
+          "title": "Flash Deal Appear & Claim",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e06_flash_deal_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e06_flash_deal_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E07",
+          "title": "Treasure Chest Found",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/e07_chest_found.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E08",
+          "title": "Treasure Chest Open (Lock & Lid)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e08_chest_open_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e08_chest_open_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E09",
+          "title": "Captain Wheel Spin & Ticks",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e09_wheel_tick_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e09_wheel_tick_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e09_wheel_tick_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E10",
+          "title": "Building Construction / Small Upgrade",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e10_build_upgrade_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e10_build_upgrade_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E11",
+          "title": "Major Expansion (Pier / Town Hall / Lighthouse)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e11_major_build_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e11_major_build_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E12",
+          "title": "Smokehouse & Ice House Collect",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e12_passive_collect_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e12_passive_collect_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e12_passive_collect_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E13",
+          "title": "Fish Ponds Stock, Breed & Harvest",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e13_fish_ponds_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e13_fish_ponds_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e13_fish_ponds_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E14",
+          "title": "Aquarium Exhibit & Hotel Collect",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e14_aquarium_hotel_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e14_aquarium_hotel_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E15",
+          "title": "Auction House Bell, Bid & Gavel",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e15_auction_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e15_auction_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e15_auction_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E16",
+          "title": "Tackle Workshop & Dr. Reed Set Reward",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e16_workshop_reed_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e16_workshop_reed_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E17",
+          "title": "Quests & Challenges (Accept, Step, Claim)",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e17_quest_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e17_quest_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e17_quest_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E18",
+          "title": "Rival Duel: Horn, Catch & Lead Change",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e18_rival_duel_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e18_rival_duel_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e18_rival_duel_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "E19",
+          "title": "Bestiary Book: Open & Page Flip",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/e19_bestiary_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/e19_bestiary_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/e19_bestiary_03.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 42
+    },
+    {
+      "id": "movement_ui",
+      "label": "Bewegung & UI (B + F)",
+      "items": [
+        {
+          "id": "B01",
+          "title": "Footstep: Wood Pier",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/b01_step_wood_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/b01_step_wood_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/b01_step_wood_03.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/sfx/b01_step_wood_04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "B02",
+          "title": "Footstep: Stone Plaza",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/b02_step_stone_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/b02_step_stone_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/b02_step_stone_03.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/sfx/b02_step_stone_04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "B03",
+          "title": "Footstep: Beach Sand",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/b03_step_sand_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/b03_step_sand_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/b03_step_sand_03.mp3"
+            },
+            {
+              "label": "Take 4",
+              "path": "assets/audio/sfx/b03_step_sand_04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "B04",
+          "title": "World Interaction",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/b04_interact.mp3"
+            }
+          ]
+        },
+        {
+          "id": "B08",
+          "title": "Opening Cutscene Cues",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/b08_cutscene_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/b08_cutscene_02.mp3"
+            },
+            {
+              "label": "Take 3",
+              "path": "assets/audio/sfx/b08_cutscene_03.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F01",
+          "title": "Menu / Modal Open & Close",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/f01_modal_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/f01_modal_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F02",
+          "title": "World Map Open & Tab Switch",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/f02_world_map_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/f02_world_map_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F03",
+          "title": "Tab Switch & Filter Click",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/f03_tab_click_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/f03_tab_click_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F04",
+          "title": "Button Click & Skin Swap",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "Take 1",
+              "path": "assets/audio/sfx/f04_button_skin_01.mp3"
+            },
+            {
+              "label": "Take 2",
+              "path": "assets/audio/sfx/f04_button_skin_02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F05",
+          "title": "Error / Locked Action",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/f05_locked.mp3"
+            }
+          ]
+        },
+        {
+          "id": "F06",
+          "title": "Audio Slider Preview Ratchet",
+          "bus": "sfx",
+          "mode": "oneshot",
+          "takes": [
+            {
+              "label": "SFX",
+              "path": "assets/audio/sfx/f06_slider_preview.mp3"
+            }
+          ]
+        }
+      ],
+      "fileCount": 26
+    }
+  ]
+}
