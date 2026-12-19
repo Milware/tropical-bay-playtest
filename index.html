@@ -7,16 +7,16 @@
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
     <style id="catch-v11-actions-style">#panel[data-screen=landed] .actions:has(#keep-card-action:not([hidden])){width:min(94vw,356px);max-width:100%;margin:0 auto;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch!important;gap:8px!important;display:grid!important}body #panel[data-screen=landed]:not(#_#_) .actions #action.arcade-primary{order:-1;border-image-source:var(--catch-btn-gold-url)!important;color:#2c1708!important;text-shadow:0 1px #fff8ceb8!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:2px!important;min-height:54px!important;padding:7px 10px!important;line-height:1.05!important;display:flex!important}#panel[data-screen=landed] .actions #action:disabled{opacity:.72;filter:grayscale(.45)drop-shadow(0 3px 5px #0a080473)}#panel[data-screen=landed] .actions #keep-card-action{order:0;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:2px!important;min-height:54px!important;padding:7px 10px!important;line-height:1.05!important;display:flex!important}#panel[data-screen=landed] .actions #keep-card-action[hidden]{display:none!important}#panel[data-screen=landed] .actions #keep-card-action:disabled{opacity:.68;filter:grayscale(.55)drop-shadow(0 3px 5px #0a08046b);cursor:default}#panel[data-screen=landed] .actions #catch-make-room-btn{order:2;grid-column:1/-1}#panel[data-screen=landed] .catch-btn-main{letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;font-size:13px;font-weight:950;line-height:1.05;display:block}#panel[data-screen=landed] .catch-btn-sub{letter-spacing:.04em;text-transform:uppercase;font-variant-numeric:tabular-nums;white-space:nowrap;justify-content:center;align-items:center;gap:4px;font-size:11px;font-weight:900;line-height:1;display:inline-flex}#panel[data-screen=landed] #keep-card-action .catch-btn-sub{color:#fff6c2;text-shadow:0 1.5px 2px #06121ce0}#panel[data-screen=landed] #keep-card-action.hs-btn-emerald .catch-btn-sub{color:#fff4a3;text-shadow:0 1.5px 2px #062c12eb}#panel[data-screen=landed] .catch-btn-coin{object-fit:contain;filter:drop-shadow(0 1px 1.5px #180c028c);flex:none;width:15px;height:15px}#catch-master-note,#catch-save-deck-btn{display:none!important}.catch-fly-token{z-index:9999;pointer-events:none;will-change:transform, opacity;background:#0c2636;border:2px solid #ffe07a;border-radius:0;justify-content:center;align-items:center;width:54px;height:54px;display:flex;position:fixed;top:0;left:0;overflow:hidden;box-shadow:0 8px 18px #040c16b8}.catch-fly-token.is-card{border-color:#6ef4ff;width:44px;height:68px}.catch-fly-token img{object-fit:cover;width:100%;height:100%;display:block}#open-bestiary.is-book-receive-pop{animation:.36s cubic-bezier(.22,1.32,.36,1) catchBookReceivePop}@keyframes catchBookReceivePop{0%{filter:brightness();transform:scale(1)}42%{filter:brightness(1.25)drop-shadow(0 0 10px #ffe076d9);transform:scale(1.2)}to{filter:brightness();transform:scale(1)}}@media (width<=400px){#panel[data-screen=landed] .actions:has(#keep-card-action:not([hidden])){gap:6px!important}#panel[data-screen=landed] .catch-btn-main{font-size:12px}#panel[data-screen=landed] .catch-btn-sub{font-size:10.5px}}</style>
-    <script type="module" crossorigin src="./assets/index-96U6CY4p.js"></script>
+    <script type="module" crossorigin src="./assets/index-BFUhm9XU.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-P3Pd_6ND.js">
     <link rel="modulepreload" crossorigin href="./assets/three-core-B8LuxVtC.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-BANEZAVp.js">
     <link rel="modulepreload" crossorigin href="./assets/catalog-B6pvXObC.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-j0cDTYE1.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-CADIVRn_.js">
-    <link rel="modulepreload" crossorigin href="./assets/overlays-BuRIwSJG.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-Ba5t6kTx.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-LeQewZKZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/overlays-DOwUw9eO.js">
     <link rel="stylesheet" crossorigin href="./assets/island-a8AjeIMa.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-BH4Dr95A.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C9fPYf8s.css">
   </head>
   <body>
     <main>
@@ -108,47 +108,48 @@
             <button type="button" id="menu-close" class="arcade-secondary" aria-label="Close menu">×</button>
           </div>
           <section class="pause-audio-mixer" aria-label="Audio Volume">
+            <h3 class="pause-audio-heading">AUDIO SETTINGS</h3>
             <div class="pause-audio-row">
               <label for="audio-slider-music" class="pause-audio-label">MUSIC</label>
-              <input id="audio-slider-music" class="pause-audio-slider" data-audio-bus="music" type="range" min="0" max="100" step="1" value="75" aria-label="Music volume">
+              <input id="audio-slider-music" class="pause-audio-slider" data-audio-bus="music" type="range" min="0" max="100" step="1" value="75" style="--slider-pct:75%" aria-label="Music volume">
               <output id="audio-value-music" class="pause-audio-value" for="audio-slider-music">75%</output>
             </div>
             <div class="pause-audio-row">
               <label for="audio-slider-sfx" class="pause-audio-label">SFX</label>
-              <input id="audio-slider-sfx" class="pause-audio-slider" data-audio-bus="sfx" type="range" min="0" max="100" step="1" value="85" aria-label="Sound Effects volume">
+              <input id="audio-slider-sfx" class="pause-audio-slider" data-audio-bus="sfx" type="range" min="0" max="100" step="1" value="85" style="--slider-pct:85%" aria-label="Sound Effects volume">
               <output id="audio-value-sfx" class="pause-audio-value" for="audio-slider-sfx">85%</output>
             </div>
             <div class="pause-audio-row">
               <label for="audio-slider-ambience" class="pause-audio-label">SEA</label>
-              <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" aria-label="Ambience volume">
+              <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" style="--slider-pct:75%" aria-label="Ambience volume">
               <output id="audio-value-ambience" class="pause-audio-value" for="audio-slider-ambience">75%</output>
             </div>
             <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>VIBRATION: ON</button>
           </section>
           <div class="pause-choices">
             <button type="button" id="menu-map" class="arcade-secondary pause-nav-tile">
-              <img class="pause-nav-ico" src="./assets/icon_nav_map-Cb_H16M_.webp" alt="" aria-hidden="true">
+              <img class="pause-nav-ico" src="./assets/icon_nav_map-Ctgxsy_4.webp" alt="" aria-hidden="true">
               <span>WORLD MAP</span>
             </button>
             <button type="button" id="menu-gear" class="arcade-secondary pause-nav-tile">
-              <img class="pause-nav-ico" src="./assets/icon_nav_bag-tpkH0wU0.webp" alt="" aria-hidden="true">
+              <img class="pause-nav-ico" src="./assets/icon_nav_bag-BFtp1vX3.webp" alt="" aria-hidden="true">
               <span>BAG &amp; GEAR</span>
             </button>
             <button type="button" id="menu-field-guide" class="arcade-secondary pause-field-guide-btn pause-nav-tile">
-              <img class="pause-nav-ico" src="./assets/icon_nav_guide-CR-yjEF4.webp" alt="" aria-hidden="true">
+              <img class="pause-nav-ico" src="./assets/icon_nav_guide-Co6vzCYN.webp" alt="" aria-hidden="true">
               <span>FIELD GUIDE</span>
             </button>
             <button type="button" id="menu-save-tile" class="arcade-secondary pause-nav-tile">
-              <img class="pause-nav-ico" src="./assets/icon_nav_save-Eepf5cgJ.webp" alt="" aria-hidden="true">
+              <img class="pause-nav-ico" src="./assets/icon_nav_save-B152scHn.webp" alt="" aria-hidden="true">
               <span>SAVE BACKUP</span>
             </button>
           </div>
           <div class="pause-progress-strip" aria-label="Discovery progress">
             <div class="pause-progress-bar">
-              <span id="pause-fish-progress-fill" class="pause-progress-fill" style="clip-path:inset(0 85% 0 0)"></span>
+              <span id="pause-fish-progress-fill" class="pause-progress-fill" style="clip-path:inset(0 100% 0 0);opacity:0"></span>
               <strong id="pause-fish-progress-label">0 / 103 FISH DISCOVERED</strong>
             </div>
-            <p id="pause-harbor-status" class="pause-harbor-status">TROPICAL BAY | TOWN HALL LV. 1</p>
+            <p id="pause-harbor-status" class="pause-harbor-status">TROPICAL BAY   TOWN HALL LV. 1</p>
           </div>
           <details id="pause-more-drawer" class="later-unlocks-drawer pause-more-drawer">
             <summary>MORE OPTIONS</summary>
