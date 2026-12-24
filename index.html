@@ -6,15 +6,15 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-D6oHumRH.js"></script>
+    <script type="module" crossorigin src="./assets/index-ClfBSKSc.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three-core-DWe-ISLt.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-DMNZCjlz.js">
     <link rel="modulepreload" crossorigin href="./assets/catalog-BU01IzQp.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-BL2JA2Fb.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-BfNCWxgW.js">
-    <link rel="modulepreload" crossorigin href="./assets/overlays-Ai7y-STU.js">
+    <link rel="modulepreload" crossorigin href="./assets/island-DI9IQSma.js">
+    <link rel="modulepreload" crossorigin href="./assets/tutorial-vu4abPQ5.js">
+    <link rel="modulepreload" crossorigin href="./assets/overlays-CDzcVBwf.js">
     <link rel="stylesheet" crossorigin href="./assets/island-BbKoSN0y.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-D0bVFltq.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-pYVGgMf_.css">
   </head>
   <body>
     <main>
@@ -121,7 +121,10 @@
               <input id="audio-slider-ambience" class="pause-audio-slider" data-audio-bus="ambience" type="range" min="0" max="100" step="1" value="75" style="--slider-pct:75%" aria-label="Ambience volume">
               <output id="audio-value-ambience" class="pause-audio-value" for="audio-slider-ambience">75%</output>
             </div>
-            <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>Haptics: On</button>
+            <div class="pause-audio-toggles">
+              <button type="button" id="menu-mute" class="arcade-secondary pause-toggle" aria-pressed="false" aria-label="Mute all game audio">SOUND: ON</button>
+              <button type="button" id="menu-vibration" class="arcade-secondary pause-toggle" aria-pressed="true" hidden>Haptics: On</button>
+            </div>
           </section>
           <div class="pause-choices">
             <button type="button" id="menu-map" class="arcade-secondary pause-nav-tile">
