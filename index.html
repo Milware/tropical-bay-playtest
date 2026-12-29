@@ -6,15 +6,18 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-Dp99_SDn.js"></script>
+    <script type="module" crossorigin src="./assets/index-CUQZTbdB.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three-core-DpUEXYrV.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-Ci1zDKGA.js">
-    <link rel="modulepreload" crossorigin href="./assets/catalog-BNcEI6Ef.js">
-    <link rel="modulepreload" crossorigin href="./assets/island-Dur6VXnC.js">
-    <link rel="modulepreload" crossorigin href="./assets/tutorial-6TzSvQPD.js">
-    <link rel="modulepreload" crossorigin href="./assets/overlays-DAXKnAZx.js">
-    <link rel="stylesheet" crossorigin href="./assets/island-DeQ4Dn52.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-C31LEs6x.css">
+    <link rel="modulepreload" crossorigin href="./assets/core-base-ChF84HYn.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-catalog-ipj67ddf.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-world-layout-CcxxmARh.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-world-meta-DhqetbvL.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-sim-IAVhT_I9.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-gameplay-Cx6XCKwR.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-sea-progress-DrfaRc8t.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-shell-B9VPLBzo.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-B6h4vPq4.css">
   </head>
   <body>
     <main>
@@ -23,10 +26,10 @@
       <header>
         <button type="button" id="open-map" class="location arcade-plate tb-hud-pill" aria-label="Open Map" aria-haspopup="dialog" disabled><img class="hud-pixel-icon location-icon" src="./assets/icon_compass_pop-BIUreHmd.webp" width="36" height="36" alt="" aria-hidden="true"><span id="region-name">Shallow Waters</span></button>
         <div class="hud-actions">
-          <span class="hud-coins arcade-plate tb-hud-pill"><i class="coin-icon" aria-hidden="true"></i><strong id="hud-coins">0</strong><span class="visually-hidden"> Coins</span></span>
+          <span class="hud-coins arcade-plate tb-hud-pill"><img class="hud-pixel-icon coin-icon" src="./assets/icon_coin_pop-DOaatARV.webp" width="34" height="34" alt="" aria-hidden="true"><strong id="hud-coins">0</strong><span class="visually-hidden"> Coins</span></span>
           <button type="button" class="arcade-secondary arcade-plate hud-bag tb-hud-pill" id="open-inventory" aria-label="Bag" aria-haspopup="dialog" disabled><img class="hud-pixel-icon basket-icon" src="./assets/icon_bag_pop-DFgj4N1d.webp" width="36" height="36" alt="" aria-hidden="true"><span>Bag</span><em id="hud-bag-badge" class="hud-bag-badge">0/5</em><b id="hud-gear-dot" class="hud-notify-dot" hidden aria-hidden="true">!</b></button>
           <button type="button" class="arcade-secondary arcade-plate hud-bestiary tb-hud-pill" id="open-bestiary" aria-label="Bestiary" aria-haspopup="dialog" disabled><img class="hud-pixel-icon book-icon" src="./assets/icon_book_pop-7z6I6JLT.webp" width="34" height="34" alt="" aria-hidden="true"><span id="hud-bestiary-dot" class="hud-new-dot hud-notify-dot" hidden aria-hidden="true">!</span></button>
-          <button type="button" class="arcade-secondary arcade-plate tb-hud-pill" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><i class="pause-icon" aria-hidden="true"></i></button>
+          <button type="button" class="arcade-secondary arcade-plate tb-hud-pill" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><img class="hud-pixel-icon pause-icon" src="./assets/icon_pause_pop-DwhcxSRs.webp" width="22" height="22" alt="" aria-hidden="true"></button>
         </div>
       </header>
       <div id="camera-zoom-controls" role="group" aria-label="Camera zoom" hidden>
@@ -42,7 +45,6 @@
             <div class="arcade-stage catch-stage">
               <div class="catch-foil" aria-hidden="true"></div>
               <div class="catch-particles" aria-hidden="true"></div>
-              <canvas id="fish-image" aria-hidden="true" width="216" height="96"></canvas>
             </div>
             <h1 id="fish-name"></h1><p id="fish-value"></p>
           </div>
@@ -76,15 +78,10 @@
             <button type="button" id="boat-anchor" class="arcade-secondary" hidden>Sail</button>
           </div>
         </div>
-        <div id="cast-timing" hidden aria-label="Cast timing"><div id="cast-zone"></div><i id="cast-needle"></i></div>
         <p id="hint" role="status"><strong id="gesture-title" hidden></strong> <span id="hint-text"></span></p>
-        <div id="drill-stats" hidden>
-          <span hidden><strong id="hook-clock" class="arcade-number" role="timer"></strong></span>
-          <span><strong id="snap-risk" class="arcade-number"></strong> Snap Risk / s</span>
-        </div>
         <div class="actions">
-          <button id="action" type="button" class="arcade-primary tb-btn-gold"></button>
-          <button id="keep-card-action" type="button" class="catch-save-deck-btn tb-btn-blue" hidden></button>
+          <button id="action" type="button" class="arcade-primary"></button>
+          <button id="keep-card-action" type="button" class="catch-save-deck-btn ui-btn-secondary" hidden></button>
           <button id="catch-make-room-btn" type="button" class="arcade-secondary catch-make-room-btn" hidden>Make Room</button>
         </div>
       </div>
