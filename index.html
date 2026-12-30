@@ -6,18 +6,18 @@
     <title>There's always a bigger Fish</title>
     <link rel="icon" href="data:,">
     <script src="https://www.youtube.com/game_api/v1"></script>
-    <script type="module" crossorigin src="./assets/index-CbMNBFpA.js"></script>
+    <script type="module" crossorigin src="./assets/index-DrqyPeGo.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/three-core-DpUEXYrV.js">
     <link rel="modulepreload" crossorigin href="./assets/three-runtime-Ci1zDKGA.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-base-A8O6NBny.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-catalog-DUGlnOAs.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-world-layout-BN87Tqmf.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-world-meta-BHzsZ6XZ.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-sim-BBfe8FFv.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-gameplay-nXPkmXqW.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-sea-progress-S1ptZREd.js">
-    <link rel="modulepreload" crossorigin href="./assets/core-shell-CYsyRtde.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-B6h4vPq4.css">
+    <link rel="modulepreload" crossorigin href="./assets/core-base-DGY4O7NU.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-catalog-DRK0KgM-.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-world-layout-kFX2s7Bh.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-world-meta-D7F2GnL9.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-sim-CJG5ELRy.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-gameplay-BCVEzCnS.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-sea-progress-DrOr8gih.js">
+    <link rel="modulepreload" crossorigin href="./assets/core-shell-Dg7eZj-J.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DpMvlO5c.css">
   </head>
   <body>
     <main>
@@ -27,7 +27,7 @@
         <button type="button" id="open-map" class="location arcade-plate tb-hud-pill" aria-label="Open Map" aria-haspopup="dialog" disabled><img class="hud-pixel-icon location-icon" src="./assets/icon_compass_pop-BIUreHmd.webp" width="36" height="36" alt="" aria-hidden="true"><span id="region-name">Shallow Waters</span></button>
         <div class="hud-actions">
           <span class="hud-coins arcade-plate tb-hud-pill"><img class="hud-pixel-icon coin-icon" src="./assets/icon_coin_pop-DOaatARV.webp" width="34" height="34" alt="" aria-hidden="true"><strong id="hud-coins">0</strong><span class="visually-hidden"> Coins</span></span>
-          <button type="button" class="arcade-secondary arcade-plate hud-bag tb-hud-pill" id="open-inventory" aria-label="Bag" aria-haspopup="dialog" disabled><img class="hud-pixel-icon basket-icon" src="./assets/icon_bag_pop-DFgj4N1d.webp" width="36" height="36" alt="" aria-hidden="true"><span>Bag</span><em id="hud-bag-badge" class="hud-bag-badge">0/5</em><b id="hud-gear-dot" class="hud-notify-dot" hidden aria-hidden="true">!</b></button>
+          <button type="button" class="arcade-secondary arcade-plate hud-bag tb-hud-pill" id="open-inventory" aria-label="Bag" aria-haspopup="dialog" disabled><img class="hud-pixel-icon basket-icon" src="./assets/icon_bag_pop-DFgj4N1d.webp" width="36" height="36" alt="" aria-hidden="true"><span>Bag</span><em id="hud-bag-badge" class="hud-bag-badge">0/4</em><b id="hud-gear-dot" class="hud-notify-dot" hidden aria-hidden="true">!</b></button>
           <button type="button" class="arcade-secondary arcade-plate hud-bestiary tb-hud-pill" id="open-bestiary" aria-label="Bestiary" aria-haspopup="dialog" disabled><img class="hud-pixel-icon book-icon" src="./assets/icon_book_pop-7z6I6JLT.webp" width="34" height="34" alt="" aria-hidden="true"><span id="hud-bestiary-dot" class="hud-new-dot hud-notify-dot" hidden aria-hidden="true">!</span></button>
           <button type="button" class="arcade-secondary arcade-plate tb-hud-pill" id="open-pause" aria-label="Pause" aria-haspopup="dialog" disabled><img class="hud-pixel-icon pause-icon" src="./assets/icon_pause_pop-DwhcxSRs.webp" width="22" height="22" alt="" aria-hidden="true"></button>
         </div>
@@ -50,7 +50,7 @@
           </div>
         </div>
       </section>
-      <section id="make-room-sheet" class="make-room-sheet" role="dialog" aria-modal="true" aria-labelledby="make-room-title" hidden></section>
+      <dialog id="make-room-sheet" class="make-room-sheet ui-dialog-popup" aria-labelledby="make-room-title" hidden></dialog>
       <div id="fish-cue" role="status" hidden><strong id="cue-title" class="arcade-title"></strong><small id="cue-detail" class="arcade-plate"></small></div>
       <aside id="drill" hidden aria-label="Fishing reel">
         <span class="tension-title" aria-hidden="true">LINE TENSION</span>
@@ -144,7 +144,7 @@
           <div class="pause-progress-strip" aria-label="Discovery progress">
             <div class="pause-progress-bar">
               <span id="pause-fish-progress-fill" class="pause-progress-fill" style="clip-path:inset(0 100% 0 0);opacity:0"></span>
-              <strong id="pause-fish-progress-label">0 / 103 FISH DISCOVERED</strong>
+              <strong id="pause-fish-progress-label">0 / 104 FISH DISCOVERED</strong>
             </div>
             <p id="pause-harbor-status" class="pause-harbor-status">TROPICAL BAY   TOWN HALL LV. 1</p>
           </div>
@@ -154,7 +154,7 @@
               <button type="button" id="replay-tutorial" class="arcade-secondary pause-subtle">REPLAY TUTORIAL</button>
             </div>
           </details>
-          <button type="button" id="menu-retreat-bounty" class="arcade-secondary pause-subtle" hidden>RETREAT FROM BOUNTY</button>
+          <button type="button" id="menu-retreat-bounty" class="arcade-secondary pause-subtle ui-btn-danger" hidden>RETREAT FROM BOUNTY</button>
           <button type="button" id="menu-action" class="arcade-primary pause-resume-cta">RESUME GAME!</button>
           <p id="pause-version-line" class="pause-version-line" tabindex="0">Tropical Bay v1.0</p>
         </div>
